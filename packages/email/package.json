@@ -13,7 +13,7 @@
   "devDependencies": {
     "@teamflow/tsconfig": "workspace:*",
     "@types/bun": "catalog:",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "typescript": "catalog:"
   },
   "dependencies": {
