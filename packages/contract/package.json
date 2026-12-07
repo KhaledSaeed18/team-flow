@@ -15,7 +15,7 @@
     "typescript": "catalog:"
   },
   "dependencies": {
-    "@orpc/contract": "^1.16.6",
+    "@orpc/contract": "^1.17.3",
     "@teamflow/domain": "workspace:*",
     "zod": "catalog:"
   }

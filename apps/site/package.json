@@ -11,8 +11,8 @@
   "dependencies": {
     "@astrojs/starlight": "^0.43.2",
     "@fontsource-variable/schibsted-grotesk": "^5.3.0",
-    "astro": "^7.4.13",
-    "sharp": "^0.35.5"
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@teamflow/tsconfig": "workspace:*",

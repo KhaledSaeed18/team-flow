@@ -19,10 +19,10 @@
     "y-websocket": "^3.1.0"
   },
   "dependencies": {
-    "@orpc/contract": "^1.16.6",
-    "@orpc/openapi": "^1.16.6",
+    "@orpc/contract": "^1.17.3",
+    "@orpc/openapi": "^1.17.3",
     "@orpc/server": "^1.16.1",
-    "@orpc/zod": "^1.16.6",
+    "@orpc/zod": "^1.17.3",
     "@teamflow/auth": "workspace:*",
     "@teamflow/contract": "workspace:*",
     "@teamflow/db": "workspace:*",
@@ -32,9 +32,9 @@
     "aws4fetch": "^1.0.20",
     "hono": "^4.13.23",
     "lib0": "^0.2.120",
-    "pg-boss": "^12.40.0",
+    "pg-boss": "^12.41.0",
     "pino": "^10.4.0",
-    "postgres": "^4.1.1",
+    "postgres": "^4.2.0",
     "y-protocols": "^1.0.7",
     "yjs": "^13.6.33",
     "zod": "catalog:"
