@@ -14,7 +14,7 @@
     "@teamflow/domain": "workspace:*",
     "@teamflow/realtime": "workspace:*",
     "nodemailer": "^10.6.1",
-    "pg-boss": "^12.40.0",
+    "pg-boss": "^12.43.0",
     "pino": "^10.4.0",
     "zod": "catalog:",
     "@teamflow/email": "workspace:*"
